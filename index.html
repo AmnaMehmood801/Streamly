@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Streamly — Unlimited Movies, TV Shows and More</title>
+  <meta name="description" content="Watch unlimited movies, TV shows and more. Watch anywhere. Cancel anytime.">
+  <meta name="theme-color" content="#E50914">
+  <meta property="og:title" content="Streamly — Unlimited Movies, TV Shows and More">
+  <meta property="og:description" content="Watch unlimited movies, TV shows and more. Watch anywhere. Cancel anytime.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/og-cover.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============================= NAVBAR ============================= -->
+  <header class="navbar">
+    <div class="container navbar__inner">
+
+      <a href="#" class="navbar__logo" aria-label="Streamly home">STREAMLY</a>
+
+      <input type="checkbox" id="navbar-toggle" class="navbar__toggle-input" aria-hidden="true">
+      <label for="navbar-toggle" class="navbar__toggle" aria-label="Open menu" aria-controls="navbar-nav" aria-expanded="false">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </label>
+
+      <nav class="navbar__nav" id="navbar-nav" aria-label="Primary">
+        <label class="navbar__lang" for="language-select">
+          <span class="visually-hidden">Choose language</span>
+          <select id="language-select" class="navbar__lang-select">
+            <option value="en">English</option>
+            <option value="es">Español</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+          </select>
+        </label>
+        <a href="#" class="btn btn--primary btn--small">Sign In</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============================= HERO ============================= -->
+    <section class="hero">
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <h1 class="hero__title">Unlimited movies, TV shows and more</h1>
+        <p class="hero__subtitle">Watch anywhere. Cancel anytime.</p>
+        <p class="hero__prompt">Ready to watch? Enter your email to create or restart your membership.</p>
+
+        <form class="hero__form" action="#" onsubmit="return false;" novalidate>
+          <label class="visually-hidden" for="hero-email">Email address</label>
+          <input
+            class="hero__input"
+            type="email"
+            id="hero-email"
+            name="email"
+            placeholder="Email address"
+            required
+            autocomplete="email"
+            inputmode="email">
+          <button type="submit" class="btn btn--primary btn--large hero__cta">
+            Get Started <span aria-hidden="true">&rsaquo;</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============================= FEATURES ============================= -->
+    <section class="features" aria-label="Product features">
+      <div class="container">
+
+      <article class="feature">
+        <div class="feature__media">
+          <img class="feature__image" src="images/flat-screen.png" alt="A large flat-screen television displaying a streaming home screen in a modern living room" loading="lazy" decoding="async" width="1200" height="900">
+        </div>
+        <div class="feature__content">
+          <h2 class="feature__title">Watch on your TV</h2>
+          <p class="feature__text">
+            Stream on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players
+            and more — all included with your membership, no extra hardware to buy.
+          </p>
+        </div>
+      </article>
+
+      <article class="feature feature--reverse">
+        <div class="feature__media">
+          <img class="feature__image" src="images/download-shows.png" alt="Close-up of a smartphone screen showing a downloaded show ready for offline playback" loading="lazy" decoding="async" width="1200" height="900">
+        </div>
+        <div class="feature__content">
+          <h2 class="feature__title">Download your shows to watch offline</h2>
+          <p class="feature__text">
+            Save your favorites easily and always have something to watch — perfect
+            for flights, commutes, or anywhere your signal drops out.
+          </p>
+        </div>
+      </article>
+
+      <article class="feature">
+        <div class="feature__media">
+          <img class="feature__image" src="images/watch-everywhere.png" alt="Person watching a show on a laptop while relaxing outdoors" loading="lazy" decoding="async" width="1200" height="900">
+        </div>
+        <div class="feature__content">
+          <h2 class="feature__title">Watch everywhere</h2>
+          <p class="feature__text">
+            Stream unlimited movies and TV shows on your phone, tablet, laptop
+            and TV without paying extra — your plan travels with you.
+          </p>
+        </div>
+      </article>
+
+      <article class="feature feature--reverse">
+        <div class="feature__media">
+          <img class="feature__image" src="images/kids-profile.png" alt="A tablet displaying a colorful kids profile selection screen" loading="lazy" decoding="async" width="1200" height="900">
+        </div>
+        <div class="feature__content">
+          <h2 class="feature__title">Create profiles for kids</h2>
+          <p class="feature__text">
+            Send kids on adventures with their favorite characters in a space made
+            just for them — free with your membership, no extra charge.
+          </p>
+        </div>
+      </article>
+
+      </div>
+    </section>
+
+    <!-- ============================= TRENDING MOVIES ============================= -->
+    <section class="catalog" id="movies" aria-labelledby="movies-heading">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-head__eyebrow">Trending Now</p>
+          <h2 class="section-head__title" id="movies-heading">Trending Movies</h2>
+        </header>
+
+        <ul class="movie-grid">
+
+          <li class="movie-card">
+            <img class="movie-card__poster" src="images/glass-horizon.png" alt="Poster for the film Glass Horizon" loading="lazy" decoding="async" width="400" height="600">
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Glass Horizon</h3>
+              <p class="movie-card__meta">Sci-Fi &middot; Drama</p>
+              <span class="movie-card__rating"><span aria-hidden="true">&#9733;</span> <span class="visually-hidden">Rating:</span> 8.4</span>
+            </div>
+          </li>
+
+          <li class="movie-card">
+            <img class="movie-card__poster" src="images/midnight-ledger.png" alt="Poster for the film Midnight Ledger" loading="lazy" decoding="async" width="400" height="600">
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Midnight Ledger</h3>
+              <p class="movie-card__meta">Thriller &middot; Crime</p>
+              <span class="movie-card__rating"><span aria-hidden="true">&#9733;</span> <span class="visually-hidden">Rating:</span> 7.9</span>
+            </div>
+          </li>
+
+          <li class="movie-card">
+            <img class="movie-card__poster" src="images/paper-tide.png" alt="Poster for the film Paper Tide" loading="lazy" decoding="async" width="400" height="600">
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Paper Tide</h3>
+              <p class="movie-card__meta">Romance &middot; Drama</p>
+              <span class="movie-card__rating"><span aria-hidden="true">&#9733;</span> <span class="visually-hidden">Rating:</span> 8.1</span>
+            </div>
+          </li>
+
+          <li class="movie-card">
+            <img class="movie-card__poster" src="images/iron-season.png" alt="Poster for the film Iron Season" loading="lazy" decoding="async" width="400" height="600">
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Iron Season</h3>
+              <p class="movie-card__meta">Action &middot; Adventure</p>
+              <span class="movie-card__rating"><span aria-hidden="true">&#9733;</span> <span class="visually-hidden">Rating:</span> 7.6</span>
+            </div>
+          </li>
+
+          <li class="movie-card">
+            <img class="movie-card__poster" src="images/static-bloom.png" alt="Poster for the film Static Bloom" loading="lazy" decoding="async" width="400" height="600">
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Static Bloom</h3>
+              <p class="movie-card__meta">Mystery &middot; Drama</p>
+              <span class="movie-card__rating"><span aria-hidden="true">&#9733;</span> <span class="visually-hidden">Rating:</span> 8.7</span>
+            </div>
+          </li>
+
+          <li class="movie-card">
+            <img class="movie-card__poster" src="images/road-trip.png" alt="Poster for the film Road Trip" loading="lazy" decoding="async" width="400" height="600">
+            <div class="movie-card__info">
+              <h3 class="movie-card__title">Road Trip</h3>
+              <p class="movie-card__meta">Adventure &middot; Fantasy</p>
+              <span class="movie-card__rating"><span aria-hidden="true">&#9733;</span> <span class="visually-hidden">Rating:</span> 7.3</span>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================= POPULAR TV SHOWS ============================= -->
+    <section class="catalog catalog--alt" id="shows" aria-labelledby="shows-heading">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-head__eyebrow">Binge-Worthy</p>
+          <h2 class="section-head__title" id="shows-heading">Popular TV Shows</h2>
+        </header>
+
+        <ul class="show-grid">
+
+          <li class="show-card">
+            <img class="show-card__thumb" src="images/northline.png" alt="Thumbnail for the series Northline" loading="lazy" decoding="async" width="500" height="300">
+            <div class="show-card__info">
+              <h3 class="show-card__title">Northline</h3>
+              <p class="show-card__meta">3 Seasons &middot; Drama</p>
+            </div>
+          </li>
+
+          <li class="show-card">
+            <img class="show-card__thumb" src="images/harbor-signal.png" alt="Thumbnail for the series Harbor Signal" loading="lazy" decoding="async" width="500" height="300">
+            <div class="show-card__info">
+              <h3 class="show-card__title">Harbor Signal</h3>
+              <p class="show-card__meta">2 Seasons &middot; Mystery</p>
+            </div>
+          </li>
+
+          <li class="show-card">
+            <img class="show-card__thumb" src="images/firebreak.png" alt="Thumbnail for the series Firebreak" loading="lazy" decoding="async" width="500" height="300">
+            <div class="show-card__info">
+              <h3 class="show-card__title">Firebreak</h3>
+              <p class="show-card__meta">4 Seasons &middot; Action</p>
+            </div>
+          </li>
+
+          <li class="show-card">
+            <img class="show-card__thumb" src="images/wednesday.png" alt="Thumbnail for the series Wednesday" loading="lazy" decoding="async" width="500" height="300">
+            <div class="show-card__info">
+              <h3 class="show-card__title">Wednesday</h3>
+              <p class="show-card__meta">1 Season &middot; Thriller</p>
+            </div>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================= WHY CHOOSE US ============================= -->
+    <section class="why-us" aria-labelledby="why-us-heading">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-head__eyebrow">The Streamly Difference</p>
+          <h2 class="section-head__title" id="why-us-heading">Why choose us</h2>
+        </header>
+
+        <ul class="why-us__grid">
+
+          <li class="why-us__card">
+            <span class="why-us__icon why-us__icon--play" aria-hidden="true"></span>
+            <h3 class="why-us__title">Unlimited Entertainment</h3>
+            <p class="why-us__text">Thousands of movies and shows, with new titles added every week.</p>
+          </li>
+
+          <li class="why-us__card">
+            <span class="why-us__icon why-us__icon--download" aria-hidden="true"></span>
+            <h3 class="why-us__title">Offline Downloads</h3>
+            <p class="why-us__text">Save titles to any device and watch without an internet connection.</p>
+          </li>
+
+          <li class="why-us__card">
+            <span class="why-us__icon why-us__icon--devices" aria-hidden="true"></span>
+            <h3 class="why-us__title">Watch Anywhere</h3>
+            <p class="why-us__text">Stream on your phone, tablet, laptop, or TV — your plan goes with you.</p>
+          </li>
+
+          <li class="why-us__card">
+            <span class="why-us__icon why-us__icon--kids" aria-hidden="true"></span>
+            <h3 class="why-us__title">Kids Profiles</h3>
+            <p class="why-us__text">A safe, colorful space for kids included free with every membership.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================= FAQ ============================= -->
+    <section class="faq" aria-labelledby="faq-heading">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <h2 class="section-head__title" id="faq-heading">Frequently Asked Questions</h2>
+        </header>
+
+        <div class="faq__list">
+
+          <details class="faq__item">
+            <summary class="faq__question">What is Streamly?</summary>
+            <p class="faq__answer">Streamly is a streaming service offering a wide variety of award-winning movies, TV shows and more on thousands of internet-connected devices.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">How much does Streamly cost?</summary>
+            <p class="faq__answer">Plans range from budget-friendly to premium, so you can pick a price that fits your needs — see them all on the sign-up page.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">Where can I watch?</summary>
+            <p class="faq__answer">Watch anywhere, anytime, on any device with a Streamly login — including your TV, laptop, phone, or tablet.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">How do I cancel?</summary>
+            <p class="faq__answer">Streamly is flexible. There are no annoying contracts and no commitments — cancel your account online in two clicks anytime.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">What can I watch on Streamly?</summary>
+            <p class="faq__answer">Streamly has an extensive library of feature films, documentaries, series, anime, and originals you won't find anywhere else.</p>
+          </details>
+
+          <details class="faq__item">
+            <summary class="faq__question">Is Streamly good for kids?</summary>
+            <p class="faq__answer">The Kids profile comes free with your membership, giving children their own space with age-appropriate shows and movies.</p>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= NEWSLETTER ============================= -->
+    <section class="newsletter">
+      <div class="container newsletter__inner">
+        <h2 class="newsletter__title">Ready to watch? Enter your email to create your account.</h2>
+        <form class="newsletter__form" action="#" onsubmit="return false;" novalidate>
+          <label class="visually-hidden" for="newsletter-email">Email address</label>
+          <input
+            class="newsletter__input"
+            type="email"
+            id="newsletter-email"
+            name="email"
+            placeholder="Email address"
+            required
+            autocomplete="email"
+            inputmode="email">
+          <button type="submit" class="btn btn--primary btn--large">
+            Get Started <span aria-hidden="true">&rsaquo;</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================= FOOTER ============================= -->
+  <footer class="footer">
+    <div class="container">
+
+      <p class="footer__contact">Questions? Call <a href="tel:1-844-555-0199">1-844-555-0199</a></p>
+
+      <div class="footer__grid">
+
+        <nav class="footer__col" aria-label="Company links">
+          <h3 class="footer__heading">Company</h3>
+          <ul class="footer__list">
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Investor Relations</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-label="Support links">
+          <h3 class="footer__heading">Support</h3>
+          <ul class="footer__list">
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Device Support</a></li>
+            <li><a href="#">Account Access</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col" aria-label="Legal links">
+          <h3 class="footer__heading">Legal</h3>
+          <ul class="footer__list">
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Cookie Preferences</a></li>
+            <li><a href="#">Corporate Information</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__col">
+          <h3 class="footer__heading">Follow Us</h3>
+          <ul class="footer__social">
+            <li><a class="footer__social-link" href="#" aria-label="Streamly on Facebook">FB</a></li>
+            <li><a class="footer__social-link" href="#" aria-label="Streamly on Instagram">IG</a></li>
+            <li><a class="footer__social-link" href="#" aria-label="Streamly on X">X</a></li>
+            <li><a class="footer__social-link" href="#" aria-label="Streamly on YouTube">YT</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <label class="footer__lang" for="footer-language-select">
+          <span class="visually-hidden">Choose language</span>
+          <select id="footer-language-select" class="navbar__lang-select">
+            <option value="en">English</option>
+            <option value="es">Español</option>
+          </select>
+        </label>
+        <p class="footer__copyright">&copy; 2026 Streamly, Inc. Placeholder brand for portfolio purposes only.</p>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
