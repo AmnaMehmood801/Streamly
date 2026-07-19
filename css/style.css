@@ -435,6 +435,7 @@ p {
 .hero__form {
   display: flex;
   flex-direction: column;
+  align-items: stretch;
   gap: var(--space-xs);
   max-width: 560px;
   margin: var(--space-md) auto 0;
@@ -458,6 +459,7 @@ p {
 
 .hero__cta {
   white-space: nowrap;
+  align-self: center;
 }
 
 /* -----------------------------------------------------------------
@@ -620,6 +622,8 @@ p {
   width: 100%;
   background-color: var(--color-bg);
 }
+
+
 
 .show-card__info {
   padding: var(--space-sm);
@@ -841,6 +845,10 @@ p {
   background-color: rgba(255, 255, 255, 0.05);
   color: var(--color-white);
 }
+.newsletter__form button {
+  align-self: center;
+}
+
 
 .newsletter__input::placeholder {
   color: var(--color-gray-light);
@@ -939,7 +947,7 @@ p {
   }
 }
 
-/* 425px — large phones */
+/* 425px — large phones
 @media (min-width: 425px) {
   .hero__form {
     flex-direction: row;
@@ -953,7 +961,7 @@ p {
   .newsletter__input {
     flex: 1;
   }
-}
+} */
 
 /* 768px — tablets */
 @media (min-width: 768px) {
@@ -972,6 +980,18 @@ p {
     transform: none;
     opacity: 1;
     inset: auto;
+  }
+  .hero__form {
+    flex-direction: row;
+  }
+
+  .newsletter__form {
+    flex-direction: row;
+  }
+
+  .hero__input,
+  .newsletter__input {
+    flex: 1;
   }
 
   .feature {
