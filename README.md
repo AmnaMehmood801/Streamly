@@ -19,10 +19,9 @@ streamly/
 └── LICENSE
 ```
 
-## Images you still need to add
+## Images used in this project
 
-The HTML references the following images, which are **not included** in this
-repo. Drop files with these exact names into the `images/` folder:
+The HTML references the following images, stored in the `images/` folder:
 
 | File                        | Used for                              | Suggested size |
 |------------------------------|----------------------------------------|-----------------|
@@ -37,13 +36,13 @@ repo. Drop files with these exact names into the `images/` folder:
 | `iron-season.png`             | Movie poster — Iron Season             | 400×600         |
 | `static-bloom.png`            | Movie poster — Static Bloom            | 400×600         |
 | `road-trip.png`               | Movie poster — Road Trip               | 400×600         |
-| `northline.png`               | Show thumbnail — Northline              | 500×300         |
+| `north-line.png`              | Show thumbnail — Northline              | 500×300         |
 | `harbor-signal.png`           | Show thumbnail — Harbor Signal          | 500×300         |
 | `firebreak.png`               | Show thumbnail — Firebreak              | 500×300         |
 | `wednesday.png`               | Show thumbnail — Wednesday              | 500×300         |
 
 All `<img>` tags already have correct `width`/`height`/`alt` attributes and
-`loading="lazy"`, so once you add the files nothing else needs to change.
+`loading="lazy"`, so the page works as soon as these files are in place.
 
 ## Running locally
 
@@ -67,9 +66,17 @@ Then open `http://localhost:8000` in your browser.
   consolidated the duplicate rule into the reset section.
 - **Renamed mismatched image files** so filenames match their content
   (e.g. `iron-man.png` → `iron-season.png`, `the-mid-night-ledger.png` →
-  `midnight-ledger.png`, `northern-limit-line.png` → `northline.png`,
+  `midnight-ledger.png`, `northern-limit-line.png` → `north-line.png`,
   `safe-harbor.png` → `harbor-signal.png`) — avoids confusion and also
   sidesteps any accidental trademark-name collisions (e.g. "Iron Man").
+- **Fixed poster/thumbnail cropping:** movie posters and show thumbnails now
+  use properly-ratioed source images (2:3 for posters, 5:3 for thumbnails)
+  so `object-fit: cover` displays them cleanly without cutting off
+  important content like titles or faces.
+- **Responsive layout tuning:** moved the hero/newsletter form's
+  input-and-button row layout from the `425px` breakpoint to `768px`, since
+  many modern phones (e.g. iPhone 14 Pro Max at 430px) are wider than 425px
+  and were incorrectly triggering the desktop-style side-by-side layout.
 - **Accessibility:**
   - Added `aria-controls`/`aria-expanded` and a matching `id` on the mobile
     nav so the hamburger menu's state is announced to screen readers.
